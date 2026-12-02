@@ -1,0 +1,6 @@
+{
+  "renderer": "Vulkan",
+  "asyncShaderCompiler": true,
+  "shaderThreads": 4,
+  "frameLimit": 60
+}

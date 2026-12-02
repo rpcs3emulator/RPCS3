@@ -1,0 +1,9 @@
+{
+  "name": "rpcs3-fw-audit",
+  "version": "0.0.42",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "audit": "tsx src/fw_audit.ts"
+  }
+}
